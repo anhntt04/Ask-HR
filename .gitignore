@@ -1,0 +1,11 @@
+raw-data/*.pdf
+raw-data/*.docx
+raw-data/*.md
+.venv/
+.env
+.cache/
+.claude/
+__pycache__/
+reports/
+data/
+experience/
